@@ -1,0 +1,13 @@
+title: Your Name | Career Journey
+description: Notes, projects, and lessons from my career journey.
+url: "https://psrrhino.github.io"
+baseurl: "/Practice_Webpage_career"
+lang: en
+timezone: Europe/Berlin
+markdown: kramdown
+permalink: /blog/:title/
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - vendor
