@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: post
 title: Welcome to my career journal
 description: Why I am documenting my career journey in public.
 ---
