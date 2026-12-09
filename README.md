@@ -2,6 +2,16 @@
 
 A simple personal blog for documenting career growth, projects, and interview-ready lessons. It is built with Jekyll and Bootstrap and is intended for GitHub Pages.
 
+Live site: https://psrrhino.github.io/Practice_Webpage_career/
+
+## Work on this repository
+
+Install Ruby 3.1 and Bundler, then run `bundle install` and `bundle exec jekyll serve --baseurl=""` to preview at `http://localhost:4000/`. On Windows, native gems may also require the RubyInstaller MSYS2 toolchain (`ridk install`). Run `bundle exec jekyll build` and `bundle exec ruby tests/site_check.rb` before proposing a change. The same build and link checks run in GitHub Actions for pull requests and pushes to `main`.
+
+Pages live in root Markdown files, posts in `_posts/`, shared markup in `_layouts/`, and styles in `assets/css/`. See [architecture](docs/architecture.md) and [contributing](CONTRIBUTING.md) for the workflow. The guidance for coding agents lives in `AGENTS.md` and `.agents/`.
+
+The tutorial below explains how GitHub Pages works for a new repository. This repository is already connected and published; you do not need to recreate it.
+
 ## Publish this site on GitHub Pages
 
 This guide assumes you are new to GitHub. It uses the simplest setup: GitHub builds this Jekyll site from the `main` branch, then hosts it for you.

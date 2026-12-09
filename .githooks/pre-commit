@@ -1,5 +1,5 @@
 #!/bin/sh
-# Fast, dependency-free safeguards plus the standard web-project npm scripts.
+# Fast, dependency-free safeguards. Jekyll is built in CI.
 # This hook validates staged content; it never rewrites files or stages changes.
 
 set -eu
@@ -36,7 +36,9 @@ then
 fi
 
 if [ ! -f package.json ]; then
-  echo "pre-commit: no package.json; web checks skipped."
+  if [ -f Gemfile ]; then
+    echo "pre-commit: Jekyll build runs in CI."
+  fi
   exit 0
 fi
 

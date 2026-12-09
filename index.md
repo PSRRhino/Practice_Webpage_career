@@ -27,7 +27,7 @@ title: Home
       </a>
     </div>
     <div class="col-md-4">
-      <a class="card h-100 text-decoration-none text-body shadow-sm" href="{{ '/projects/' | relative_url }}">
+      <a class="card h-100 text-decoration-none text-body shadow-sm" href="{{ '/profile/' | relative_url }}">
         <div class="card-body">
           <h3 class="h5">Global GTM</h3>
           <p class="mb-0">Connecting technology, commercial narratives, and regional teams around shared opportunities.</p>
