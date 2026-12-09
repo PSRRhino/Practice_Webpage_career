@@ -5,7 +5,7 @@ title: Home
 
 <section class="hero py-5 mb-5">
   <div class="container py-lg-4">
-    <p class="text-primary fw-semibold text-uppercase small">Associate Industry CTO, Automotive</p>
+    <p class="text-primary fw-semibold text-uppercase small">Associate Field CTO, Automotive</p>
     <h1 class="display-5 fw-bold col-lg-8">Prateek Singh Raghav</h1>
     <p class="lead col-lg-8">I work at the intersection of Automotive GenAI, software-defined vehicles, and go-to-market execution—helping global teams turn scattered work into reusable, high-quality assets and move opportunities forward.</p>
     <div class="d-flex flex-wrap gap-2">
