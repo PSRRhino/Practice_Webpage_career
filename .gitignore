@@ -10,3 +10,6 @@ vendor/
 .DS_Store
 Thumbs.db
 *.swp
+
+# graphify-axet
+.graphify/
