@@ -3,43 +3,16 @@ layout: default
 title: Career
 permalink: /career/
 ---
-
-<section class="container py-5 col-lg-8">
-  <h1>Career timeline</h1>
-  <p class="lead">My career connects automotive engineering, regulated product development, and the strategy needed to scale new technology in global markets.</p>
-  <div class="timeline-item my-4">
-    <p class="small text-secondary mb-1">July 2026 - Present</p>
-    <h2 class="h4">Associate Field CTO, Automotive — NTT DATA Europe &amp; Latam</h2>
-    <p>Working on automotive technology, go-to-market strategy, and cross-functional execution from Berlin.</p>
-  </div>
-  <div class="timeline-item my-4">
-    <p class="small text-secondary mb-1">May 2024 - July 2026</p>
-    <h2 class="h4">GenAI Go-to-Market and Presales, Global Automotive — NTT DATA Europe &amp; Latam</h2>
-    <p>Shaped solution positioning and go-to-market strategy for Automotive GenAI across global markets. I developed reusable reference assets, aligned engineering, sales, and delivery teams, and helped improve presales readiness and opportunity execution.</p>
-  </div>
-  <div class="timeline-item my-4">
-    <p class="small text-secondary mb-1">January 2023 - July 2026</p>
-    <h2 class="h4">Senior Business Consultant, Automotive — NTT DATA Europe &amp; Latam</h2>
-    <p>Supported software-update management for an automotive OEM, helping translate UNECE R156 requirements into R&amp;D governance, operating models, and cross-functional coordination.</p>
-  </div>
-  <div class="timeline-item my-4">
-    <p class="small text-secondary mb-1">August 2021 - December 2022</p>
-    <h2 class="h4">Business Consultant, Automotive — NTT DATA Europe &amp; Latam</h2>
-    <p>Worked as Product Owner for cybersecurity and software-update topics, including UNECE R155/R156. I supported requirements management, agile delivery, and alignment across system, software, and functional-safety stakeholders.</p>
-  </div>
-  <div class="timeline-item my-4">
-    <p class="small text-secondary mb-1">2019 - 2021</p>
-    <h2 class="h4">Product Strategy and Product Management — ETAS</h2>
-    <p>Contributed to automotive cybersecurity-services strategy, market research, customer interviews, and product-management work. My master’s thesis explored the motivation, challenges, and benefits of scaling agile ways of working in an automotive embedded-systems provider.</p>
-  </div>
-  <div class="timeline-item my-4">
-    <p class="small text-secondary mb-1">2015 - 2017</p>
-    <h2 class="h4">Project Engineering and Production Engineering — Toyota Kirloskar Motor</h2>
-    <p>Coordinated new-vehicle launches and continuous-improvement initiatives across production engineering, vendors, and cross-functional teams. This work built my grounding in operational execution, lean improvement, and automotive delivery.</p>
-  </div>
-  <div class="timeline-item my-4">
-    <p class="small text-secondary mb-1">2014</p>
-    <h2 class="h4">Engineering Intern — VE Commercial Vehicles</h2>
-    <p>Gained early experience in manufacturing operations and engineering within the commercial-vehicle sector.</p>
-  </div>
+<div class="page-intro"><p class="eyebrow">Experience</p><h1>From automotive engineering to AI opportunity shaping.</h1><p class="lead">A career grounded in physical production and software engineering, growing toward technology strategy, AI and go-to-market collaboration.</p></div>
+<section class="timeline">
+  <article><time>July 2026 — present</time><h2>Associate Field CTO, Automotive · NTT DATA</h2><p>Supporting AI and technology opportunity shaping, solution workshops and go-to-market collaboration across the automotive sector.</p></article>
+  <article><time>May 2024 — June 2026 (overlapping role)</time><h2>Global Automotive AI · GTM and presales</h2><p>Helped build reusable reference material, supported client workshops and proposal work, and connected domain, solution and sales perspectives.</p></article>
+  <article><time>August 2021 — June 2026</time><h2>Automotive Consultant / Senior Automotive Consultant · NTT DATA</h2><p>Contributed to software-update and cybersecurity governance, requirements engineering, functional-safety tooling and automotive transformation programs.</p></article>
+  <article><time>2019 — 2021</time><h2>Product management and strategy · ETAS</h2><p>Worked on strategic marketing, an agile-transformation master's thesis, and embedded-security consulting-services positioning.</p></article>
+  <article><time>September 2015 — July 2017</time><h2>Vehicle Assembly Engineer · Toyota Kirloskar Motor</h2><p>Supported new-vehicle launches, equipment changes, production preparation and cross-functional coordination in manufacturing engineering.</p></article>
+</section>
+<section class="content">
+  <h2>Areas that connect this experience</h2>
+  <p>Automotive engineering; software-defined vehicles; requirements and governance; AI across the vehicle lifecycle; cross-regional collaboration; strategy and practical execution.</p>
+  <p class="note">This page is a public overview. It intentionally excludes customer-confidential specifics, unverified personal-attribution metrics and internal commercial information.</p>
 </section>

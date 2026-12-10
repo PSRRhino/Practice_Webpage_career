@@ -1,0 +1,13 @@
+---
+layout: default
+title: Journal
+permalink: /journal/
+---
+<div class="page-intro"><p class="eyebrow">Learning notes</p><h1>Notes from projects and practice.</h1><p class="lead">Short reflections on technology, automotive AI and building better workflows with AI.</p></div>
+<section>
+  {% if site.posts.size > 0 %}
+  <ul class="post-list">{% for post in site.posts %}<li><span class="kicker">{{ post.date | date: '%d %B %Y' }}</span><h2><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h2><p class="muted">{{ post.excerpt | strip_html | truncatewords: 34 }}</p></li>{% endfor %}</ul>
+  {% else %}
+  <div class="card"><h2>Coming soon</h2><p>I'll share my first documented project after validating its outcome.</p></div>
+  {% endif %}
+</section>

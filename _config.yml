@@ -1,23 +1,19 @@
-title: Prateek Singh Raghav | Career Journey
-description: Notes, projects, and lessons from my career journey.
+title: "Prateek Singh Raghav"
+description: "Automotive AI, strategic go-to-market, and practical technology delivery."
 url: "https://psrrhino.github.io"
 baseurl: "/Practice_Webpage_career"
 lang: en
 timezone: Europe/Berlin
 markdown: kramdown
-permalink: /blog/:title/
-
+permalink: /journal/:title/
+plugins:
+  - jekyll-seo-tag
 exclude:
   - Gemfile
   - Gemfile.lock
-  - vendor
-  - drafts
-  - docs
-  - tests
-  - SECURITY.md
-  - CONTRIBUTING.md
   - README.md
   - AGENTS.md
-  - CLAUDE.md
-  - about.md
-  - projects.md
+  - PROJECT_BRIEF.md
+  - LEARNINGS.md
+  - EVALUATION.md
+  - vendor
