@@ -1,0 +1,15 @@
+.graphify/.graphify_detect.json
+.graphify/manifest.json
+.graphify/scope.json
+.graphifyignore
+_site/
+.jekyll-cache/
+.jekyll-metadata
+.bundle/
+vendor/
+.DS_Store
+Thumbs.db
+*.swp
+
+# graphify-axet
+.graphify/
